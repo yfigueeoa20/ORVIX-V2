@@ -1,0 +1,4 @@
+conexion.php
+respaldo/
+*.log
+.DS_Store

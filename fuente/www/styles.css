@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f3f7;
+    color: #29252f;
+    font-family: Arial, sans-serif;
+    padding-bottom: 85px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+header {
+    background: #3b2a5a;
+    color: white;
+    padding: 20px;
+    border-radius: 0 0 25px 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin: 6px 0 0;
+    font-size: 14px;
+}
+
+.logo {
+    width: 210px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #3b2a5a;
+}
+
+h3 {
+    color: #4d3b66;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.buscador {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.buscador input {
+    width: 85%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.bienvenida {
+    background: #6d4c8d;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.bienvenida h1 {
+    margin-top: 0;
+}
+
+.seccion {
+    margin-top: 25px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+}
+
+.tarjeta .icono {
+    font-size: 25px;
+}
+
+.tarjeta p {
+    margin: 8px 0;
+}
+
+.tarjeta strong {
+    display: block;
+    font-size: 20px;
+    color: #3b2a5a;
+}
+
+.accesos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.acceso {
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #29252f;
+}
+
+.acceso span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -2px 10px #dddddd;
+    z-index: 10;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #6d4c8d;
+    font-size: 12px;
+    text-align: center;
+}
+
+.menu span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #6d4c8d;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+a {
+    color: #6d4c8d;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+th {
+    background: #6d4c8d;
+    color: white;
+    padding: 11px;
+    text-align: left;
+}
+
+td {
+    padding: 11px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 16px;
+    background: white;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+/* Mensajes de notificación ORVIX */
+.mensaje {
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 12px;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.mensaje-exito {
+    color: #176b3a;
+    background-color: #e8f7ee;
+    border-color: #b9e7c9;
+}
+
+.mensaje-error {
+    color: #9f2525;
+    background-color: #fdecec;
+    border-color: #f3c1c1;
+}

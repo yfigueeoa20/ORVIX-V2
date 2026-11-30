@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORVIX - Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <img src="img/logo.png" alt="Logo ORVIX" class="logo">
+        </header>
+
+        <main>
+
+            <h2>Crear cuenta</h2>
+
+            <p>Registra tus datos para comenzar a utilizar ORVIX.</p>
+
+            <form action="registrar_usuario.php" method="POST">
+
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre"
+           placeholder="Ingrese su nombre" required>
+
+    <label for="apellido">Apellido</label>
+    <input type="text" id="apellido" name="apellido"
+           placeholder="Ingrese su apellido" required>
+
+    <label for="fechaNacimiento">Fecha de nacimiento</label>
+    <input type="date" id="fechaNacimiento"
+           name="fechaNacimiento" required>
+
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" name="telefono"
+           placeholder="Ingrese su teléfono" required>
+
+    <label for="direccion">Dirección</label>
+    <input type="text" id="direccion" name="direccion"
+           placeholder="Ingrese su dirección" required>
+
+    <label for="correo">Correo electrónico</label>
+    <input type="email" id="correo" name="correo"
+           placeholder="correo@ejemplo.com" required>
+
+    <label for="contrasena">Contraseña</label>
+    <input type="password" id="contrasena" name="contrasena"
+           placeholder="Ingrese una contraseña" required>
+
+    <label for="confirmarContrasena">Confirmar contraseña</label>
+    <input type="password" id="confirmarContrasena"
+           name="confirmarContrasena"
+           placeholder="Repita su contraseña" required>
+
+    <button type="submit">Crear cuenta</button>
+
+</form>
