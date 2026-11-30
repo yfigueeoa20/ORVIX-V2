@@ -18,34 +18,55 @@
 
         <main>
 
-            <h2>Iniciar sesión</h2>
+            <h2>Bienvenido a ORVIX</h2>
 
-            <p>Ingresa a tu cuenta para continuar.</p>
+            <p>Gestiona tu negocio desde un solo lugar.</p>
 
-         <form action="verificar_login.php" method="POST">
+            <h3>Iniciar sesión</h3>
 
-    <label for="correo">Correo electrónico</label>
+            <form action="verificar_login.php" method="POST">
 
-    <input
-        type="email"
-        id="correo"
-        name="correo"
-        placeholder="correo@ejemplo.com"
-        required
-    >
+                <label for="correo">Correo electrónico</label>
 
-    <label for="contrasena">Contraseña</label>
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="correo@ejemplo.com"
+                    required
+                >
 
-    <input
-        type="password"
-        id="contrasena"
-        name="contrasena"
-        placeholder="Ingrese su contraseña"
-        required
-    >
+                <label for="contrasena">Contraseña</label>
 
-    <button type="submit">
-        Iniciar sesión
-    </button>
+                <input
+                    type="password"
+                    id="contrasena"
+                    name="contrasena"
+                    placeholder="Ingrese su contraseña"
+                    required
+                >
 
-</form>
+                <button type="submit">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <div class="opciones-cuenta">
+
+                <p>¿Ya tienes cuenta?
+                    <a href="login.html">Inicia sesión</a>
+                </p>
+
+                <p>¿No tienes cuenta?
+                    <a href="registro.html">Regístrate aquí</a>
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
